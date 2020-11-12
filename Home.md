@@ -1,6 +1,5 @@
 Welcome to the project-chatmanagerlibrary wiki!
 
-## Group Authored Section: ChatManager
 Group Members:
 
 Alfred Garcia
@@ -28,6 +27,9 @@ add and remove members from groups and/or channels
 Test plan:
 
 In order to test our library (npm package) we will be creating a website written on the MEAN stack. With the website we will show all the functionalities of the library such as messaging, file sharing and interactive forms. The website will act as the backend through which the chat manager(person) will impersonate a bot and interact with the messaging platforms such as slack. Additionally, we would like to extend bot impersonation functionality once the core features of the library are added. We would test these functionalities through the website as well.
+
+
+## Group Authored Section: ChatManager
 
 ### Platform Integration
 Name: Alfred Garcia, Xiaoxia Zhang, Wilmer Perez 
