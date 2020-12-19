@@ -42,6 +42,7 @@ Name: Alfred Garcia, Xiaoxia Zhang, Wilmer Perez
 * File sharing function
 * Form support
 * Documenting
+* Deployment to npmjs
 
 ### Backend
 Name: Brian Chambers, Alleene Lacaba, Xiaoxia Zhang
@@ -53,7 +54,7 @@ Name: Brian Chambers, Alleene Lacaba, Xiaoxia Zhang
 * Form support route
 
 ### DevOps/Frontend
-Name: Wilmer Perez, Brian Chambers
+Name: Brian Chambers
 
 * Creating tools for Tests
 * Deployment
